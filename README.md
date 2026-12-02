@@ -46,7 +46,7 @@ It is part of our Innovative Design Project on ultra-low latency handover and sl
 ## Run it
 
 ```bash
-git clone https://github.com/<your-username>/6g-handover-preauth-simulation.git
+git clone https://github.com/<dhruvidronawat1-bot>/6g-handover-preauth-simulation.git
 cd 6g-handover-preauth-simulation
 pip install -r requirements.txt
 streamlit run app.py
